@@ -3,10 +3,10 @@
 
 ---
 
-- 🔭 I’m a **Full Stack & DevOps Engineer** building scalable web apps and AI integrations
-- ⚡ Experienced with **Go, TypeScript, Next.js, MERN, Java Spring Boot, AWS & CI/CD**
-- 🧠 Deep theoretical and practical knowledge in **C, C++, Python, and CS Fundamentals**
-- 📬 Reach me at: **sagarprjpt99@gmail.com**
+-  I’m a **Full Stack & DevOps Engineer** building scalable web apps and AI integrations
+-  Experienced with **Go, TypeScript, Next.js, MERN, Java Spring Boot, AWS & CI/CD**
+-  Deep theoretical and practical knowledge in **C, C++, Python, and CS Fundamentals**
+-  Reach me at: **sagarprjpt99@gmail.com**
 
 ---
 
