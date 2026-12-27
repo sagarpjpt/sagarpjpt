@@ -20,10 +20,13 @@ Ask questions across PDFs, scans, photos, recordings and video, in English or Hi
 
 ### Evidue <sub>(working name)</sub>
 
-Shared money, clearly recorded. A private record of what you lent, borrowed and split, with balances you can trace back to each entry. Tools for small businesses to back up unpaid dues with evidence come next.
+**Every due. Backed by evidence.** Small businesses in India often wait months to be paid for work they have already delivered. An estimated [₹8.1 lakh crore](https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap08.pdf) is locked in delayed payments to MSMEs.
+
+Evidue turns the papers and messages behind an unpaid bill into one clear case: what is owed, what is proven, and what is still missing. It is the step before a supplier negotiates, takes advice, or files on the government's [MSME ODR portal](https://odr.msme.gov.in/). It is independent, not a government service.
 
 - **Status:** in development, not launched yet
 - **Built with:** Go, PostgreSQL, Next.js, React Native and Expo
+- **Same launch:** a personal app for money lent, borrowed and shared
 
 Both codebases are private.
 
