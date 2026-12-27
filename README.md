@@ -1,40 +1,65 @@
-<h1 align="center">Hi, I'm Shivam Prajapati</h1>
-<h3 align="center">Full Stack & DevOps Developer | Next.js, Go & Spring Boot | AWS, CI/CD, RAG Integration |
+# Shivam Prajapati
 
----
+**Founder of DocAgent and Evidue. Software engineer at Prepdha.**
 
--  I’m a **Full Stack & DevOps Engineer** building scalable web apps and AI integrations
--  Experienced with **Go, TypeScript, Next.js, MERN, Java Spring Boot, AWS & CI/CD**
--  Deep theoretical and practical knowledge in **C, C++, Python, and CS Fundamentals**
--  Reach me at: **sagarprjpt99@gmail.com**
+I build products end to end: Go and TypeScript backends, PostgreSQL, web and mobile apps, and AI that shows its sources.
 
----
+[Portfolio](https://shivam-prjpt.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shivam-prjpt-dev/) · [Email](mailto:prajapati.shivam.codes@gmail.com) · Hyderabad, India
 
-### Achievements & Practice
+## What I'm building
 
-- **GATE 2025 Qualified** – Rank **451** (Score: 38.38 Marks)
-- Solved all **NeetCode 150** problems – mastered core DSA concepts
-- Practicing regularly on [LeetCode](https://leetcode.com/u/sagarprjpt99/), [HackerRank](https://www.hackerrank.com/profile/shivam_prjpt99), and [CodeWars](https://www.codewars.com/users/Shivam%20Prajapati)
+### DocAgent
 
----
+<a href="https://docagent-workbench.vercel.app"><img src="assets/docagent.png" width="520" alt="DocAgent: Ask the whole pile. Get the exact page." /></a>
 
-### Skills & Technologies
+Ask questions across PDFs, scans, photos, recordings and video, in English or Hindi. Every answer opens at the page, row or second it came from.
 
-- **Languages**: C, C++, Java, Go, Python, JavaScript, TypeScript, SQL
-- **Frontend**: HTML, CSS, JavaScript, TypeScript, React.js, Next.js, TailwindCSS
-- **Backend**: Node.js, Express.js, Go, Java (Spring Boot, Servlets)
-- **AI & ML Integration**: RAG (Retrieval-Augmented Generation) Architecture, AI Integrations
-- **Cloud & DevOps**: AWS, CI/CD Pipelines, GitHub Actions, Docker, Web Deployment
-- **Databases**: MySQL, MongoDB
-- **Tools & Platforms**: Git, GitHub, Firebase, Linux, Eclipse, VS Code
-- **CS Fundamentals**: DSA, OOPs, DBMS, OS, Computer Networks, Compiler Design, COA, Digital Logic, Cloud Computing
+- **Status:** public demo is live, full workspace in private testing
+- **Built with:** Next.js, TypeScript, Python, PostgreSQL and pgvector
+- **Try it without an account:** [open the live demo](https://docagent-workbench.vercel.app/try)
 
----
+### Evidue <sub>(working name)</sub>
 
-### Projects
+Shared money, clearly recorded. A private record of what you lent, borrowed and split, with balances you can trace back to each entry. Tools for small businesses to back up unpaid dues with evidence come next.
 
-- **StudyNotion EdTech Platform** – Full-stack learning platform with course creation, enrollment, role-based dashboards, authentication, and secure payment workflow.
-  ![React](https://img.shields.io/badge/ReactJS-61DAFB?logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000?logo=jsonwebtokens&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-0C9CEE?logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
+- **Status:** in development, not launched yet
+- **Built with:** Go, PostgreSQL, Next.js, React Native and Expo
 
-- **AI Resume Analyzer** – Interactive resume scoring app providing AI-powered feedback, PDF-to-image conversion, and state management.
-  ![React](https://img.shields.io/badge/ReactJS-61DAFB?logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-000?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABbUlEQVQ4T52TO0sDQRSGv7N0i2hgoNCTkFSAhGxOTs6u0F5ASJJJLSw0sBf4F+JZ2sZjxFF4PsyDqaxl5u5l5vD2FGPoI/8bYc6F4tEr3YgYwIYgDpcBLOkA54jXYIzVzhnKzAL9+MZ4YNwB+xoL8v4cLoLXAFc7z2Z4EzvBFeRehE2oQvwHnY0CBfqHKC6Tf+ZSnFGnmfwJH+7jTK8Bq+zHYhv2ElzMYWB3qQn8B5+H6sX1sRtN7QRJvCrcgrlXGAekr4rjpxG8FJwEPh5J21F7K5FZtVnM8G/TlT0FJ3CwKyQkHZ0oYlS/HqP+w0oLqtYAXNwzWcXqN5tBG+Yix3IM+3GJNV6zzP5EB1Dkh2zC60A+HjL1YHdwAHZadVrP/KZ3UAAAAASUVORK5CYII=) ![Puter.js](https://img.shields.io/badge/Puter.js-FF3E00?logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?logo=react-router&logoColor=white)
+Both codebases are private.
+
+## Open source
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [nanotune](https://github.com/Nano-Collective/nanotune/pull/260) | Fixed the benchmark's display prompt when there is no user message | Merged |
+| [Mongoose](https://github.com/Automattic/mongoose/pull/16689) | Indexed nested projections to speed up `isSelected` | In review |
+| [node-postgres](https://github.com/brianc/node-postgres/pull/3851) | Batched extended query protocol writes on Cloudflare | In review |
+| [Knex](https://github.com/knex/knex/pull/6563) | Kept foreign key details when renaming MySQL columns | In review |
+| [BullMQ](https://github.com/taskforcesh/bullmq/pull/5069) | Optional timeout that closes idle sandboxed processors | In review |
+
+## Work
+
+**Associate Software Engineer, Prepdha** (May 2026 to present; intern from February 2026)
+
+Go APIs, Next.js web and CMS features, and React Native apps for a multi-tenant education platform. My work covers tenant isolation, Redis-backed configuration, Docker services and media delivery on AWS.
+
+## Selected public projects
+
+- [**CloudVault**](https://github.com/sagarpjpt/cloudvault): file storage with version history and viewer, editor and owner roles. Next.js, Node.js, PostgreSQL.
+- [**StudyNotion**](https://github.com/sagarpjpt/StudyNotion-EdTech): course platform with Razorpay payments and instructor dashboards. React, Node.js, MongoDB.
+- [**AI Resume Analyzer**](https://github.com/sagarpjpt/ai-resume-analyzer): resume scoring with AI feedback. React, Zustand, Puter.js.
+
+## Tools I use
+
+- **Languages:** Go, TypeScript, JavaScript, Java, Python, SQL, C++
+- **Web and mobile:** Next.js, React, React Native, Expo, Tailwind CSS
+- **Backend and data:** Go, Spring Boot, Node.js, PostgreSQL, Redis, MongoDB, MySQL
+- **AI:** retrieval (RAG), embeddings, vector search, answers with citations
+- **Cloud:** AWS S3 and CloudFront, Docker, GitHub Actions, Linux
+
+## Foundations
+
+- GATE qualified in 2025 (rank 451) and 2026
+- [NeetCode 150](https://github.com/sagarpjpt/NeetCode-150-Soln) completed, 200+ problems solved on [LeetCode](https://leetcode.com/u/sagarprjpt99/)
+- Also on [HackerRank](https://www.hackerrank.com/profile/shivam_prjpt99) and [Codewars](https://www.codewars.com/users/Shivam%20Prajapati)
+- Master of Computer Applications, CGPA 8.55
